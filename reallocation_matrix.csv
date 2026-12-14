@@ -1,0 +1,81 @@
+Region,Product Name,Factory,Recommended_Factory,Orders_To_Shift,Avg_Miles_Saved,Total_Cost_Saved
+Pacific,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,The Other Factory,561,1809.01,50742.54
+Pacific,Wonka Bar - Milk Chocolate,Wicked Choccy's,The Other Factory,545,1811.55,49364.54
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Wicked Choccy's,502,1355.58,34024.58
+Atlantic,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Wicked Choccy's,432,1355.51,29278.45
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Wicked Choccy's,392,1356.38,26584.6
+Gulf,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Wicked Choccy's,272,1391.28,18921.44
+Gulf,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Wicked Choccy's,266,1361.0,18101.37
+Gulf,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Wicked Choccy's,251,1379.13,17308.13
+Interior,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,428,684.78,14655.4
+Interior,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,444,599.91,13319.27
+Interior,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,392,631.82,12384.6
+Interior,Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,477,386.25,9212.15
+Interior,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,423,390.77,8264.84
+Pacific,Wonka Bar - Milk Chocolate,Wicked Choccy's,Lot's O' Nuts,112,1313.78,7357.06
+Pacific,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Lot's O' Nuts,103,1371.3,7062.11
+Atlantic,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,121,1069.72,6471.9
+Atlantic,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,116,1096.2,6358.08
+Pacific,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,The Other Factory,542,213.48,5787.29
+Atlantic,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,98,1141.8,5594.91
+Pacific,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,The Other Factory,491,215.14,5283.36
+Pacific,Wonka Bar - Fudge Mallows,Lot's O' Nuts,The Other Factory,476,215.13,5121.77
+Atlantic,Kazookles,The Other Factory,Wicked Choccy's,34,1633.49,2776.96
+Atlantic,Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,142,345.62,2453.54
+Gulf,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,40,1003.33,2006.56
+Gulf,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,38,1021.33,1940.42
+Gulf,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,30,1003.33,1504.92
+Atlantic,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,120,241.01,1445.82
+Interior,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Sugar Shack,28,989.67,1385.59
+Pacific,Lickable Wallpaper,Secret Factory,The Other Factory,24,1089.2,1306.99
+Gulf,Kazookles,The Other Factory,Wicked Choccy's,16,1606.34,1285.07
+Pacific,Wonka Gum,Secret Factory,The Other Factory,22,1155.05,1270.5
+Interior,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Sugar Shack,24,1032.18,1238.54
+Interior,Wonka Bar - Milk Chocolate,Wicked Choccy's,Sugar Shack,22,963.96,1060.4
+Interior,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Sugar Shack,18,1072.67,965.33
+Interior,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Sugar Shack,15,982.13,736.57
+Gulf,Wonka Gum,Secret Factory,Wicked Choccy's,24,450.11,540.1
+Pacific,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Sugar Shack,6,1184.49,355.32
+Pacific,Lickable Wallpaper,Secret Factory,Lot's O' Nuts,8,881.99,352.77
+Pacific,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,14,440.8,308.56
+Pacific,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,14,440.8,308.56
+Interior,Kazookles,The Other Factory,Secret Factory,11,520.37,286.16
+Pacific,Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,8,677.87,271.12
+Atlantic,Kazookles,The Other Factory,Secret Factory,3,1538.28,230.73
+Pacific,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,6,677.87,203.34
+Gulf,Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,49,79.46,194.8
+Gulf,Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,36,103.36,186.14
+Gulf,Kazookles,The Other Factory,Secret Factory,2,1435.09,143.5
+Pacific,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,6,440.8,132.24
+Gulf,Laffy Taffy,Sugar Shack,Wicked Choccy's,2,1306.74,130.68
+Gulf,Lickable Wallpaper,Secret Factory,Wicked Choccy's,8,325.05,130.0
+Atlantic,Wonka Gum,Secret Factory,Wicked Choccy's,30,78.42,117.64
+Pacific,Wonka Gum,Secret Factory,Lot's O' Nuts,6,363.49,109.04
+Atlantic,Laffy Taffy,Sugar Shack,Wicked Choccy's,5,411.01,102.77
+Gulf,Hair Toffee,The Other Factory,Wicked Choccy's,1,1864.08,93.2
+Atlantic,SweeTARTS,Sugar Shack,Wicked Choccy's,4,426.06,85.22
+Atlantic,Lickable Wallpaper,Secret Factory,Wicked Choccy's,26,63.89,83.05
+Atlantic,Hair Toffee,The Other Factory,Wicked Choccy's,1,1588.52,79.43
+Atlantic,Nerds,Sugar Shack,Wicked Choccy's,4,361.36,72.29
+Interior,SweeTARTS,Sugar Shack,Secret Factory,4,353.0,70.61
+Gulf,Fizzy Lifting Drinks,Sugar Shack,Wicked Choccy's,1,1306.74,65.34
+Pacific,Fizzy Lifting Drinks,Sugar Shack,Lot's O' Nuts,1,1207.06,60.35
+Pacific,SweeTARTS,Sugar Shack,The Other Factory,1,1198.65,59.93
+Pacific,Wonka Bar - Milk Chocolate,Wicked Choccy's,Sugar Shack,1,1184.49,59.22
+Pacific,Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Sugar Shack,3,302.41,45.36
+Pacific,Wonka Bar - Fudge Mallows,Lot's O' Nuts,Sugar Shack,3,302.41,45.36
+Interior,Fizzy Lifting Drinks,Sugar Shack,Secret Factory,2,424.37,42.44
+Atlantic,Fizzy Lifting Drinks,Sugar Shack,Wicked Choccy's,2,388.02,38.81
+Gulf,Everlasting Gobstopper,Secret Factory,Wicked Choccy's,1,770.23,38.51
+Pacific,Kazookles,The Other Factory,Lot's O' Nuts,3,232.58,34.89
+Pacific,Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Sugar Shack,3,225.26,33.79
+Gulf,Fun Dip,Sugar Shack,Wicked Choccy's,1,573.13,28.66
+Interior,Fun Dip,Sugar Shack,Secret Factory,1,531.6,26.58
+Atlantic,Laffy Taffy,Sugar Shack,Secret Factory,1,436.41,21.82
+Atlantic,SweeTARTS,Sugar Shack,Secret Factory,1,436.41,21.82
+Atlantic,Fun Dip,Sugar Shack,Wicked Choccy's,1,334.71,16.74
+Interior,Laffy Taffy,Sugar Shack,Secret Factory,1,317.14,15.86
+Pacific,Hair Toffee,The Other Factory,Lot's O' Nuts,1,267.06,13.35
+Pacific,Everlasting Gobstopper,Secret Factory,Lot's O' Nuts,1,235.06,11.75
+Pacific,Laffy Taffy,Sugar Shack,The Other Factory,1,158.0,7.9
+Interior,Wonka Gum,Secret Factory,Sugar Shack,1,138.47,6.92
